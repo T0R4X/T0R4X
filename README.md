@@ -141,13 +141,13 @@
 
   - *20+ . not very active on pt (maybe),,,*
   
-  - *INT WITH ME!! I don't bite (ᵗʰᵒᵘᵍʰ, ᴵ'ᵐ ᵛᵉʳʸ ᵃʷᵏʷᵃʳᵈ ᵃⁿᵈ ˡᵃᶜᵏ ᵒᶠ ʷᵒʳᵈˢ ʷʰᵉⁿ ᵗᵃˡᵏⁱⁿᵍ ᵗᵒ ⁿᵉʷ ᶠʳⁱᵉⁿᵈˢ ᵒʳ ˢᵗʳᵃⁿᵍᵉʳˢ ᵖˡˢ ᵇᵃʳᵉ ʷⁱᵗʰ ᵐᵉ)*
+  - *INT / BMF !! (ᵗʰᵒᵘᵍʰ, ᴵ'ᵐ ᵛᵉʳʸ ᵃʷᵏʷᵃʳᵈ ᵃⁿᵈ ˡᵃᶜᵏ ᵒᶠ ʷᵒʳᵈˢ ʷʰᵉⁿ ᵗᵃˡᵏⁱⁿᵍ ᵗᵒ ⁿᵉʷ ᶠʳⁱᵉⁿᵈˢ ᵒʳ ˢᵗʳᵃⁿᵍᵉʳˢ ᵖˡˢ ᵇᵃʳᵉ ʷⁱᵗʰ ᵐᵉ)*
 
   - *C.H freely anytime* **(unless stated / offtb , may C.H freely only if party)**
 
-  - *I block & hide freely*
+  - *I block & hide freely, don't harass me for this .*
 
-  - **I unfriend people with no hesitation lmao , if they are weird or ootfs are problematic**
+  - **I unfriend people if they are weird or ootfs are problematic**
 
 <p align="center">
   <a
@@ -242,7 +242,7 @@
 <p align="center">
   <a
   
-  [**ᰔ.𝙍𝙖𝙮 <- my very cool boy twin go fllw him NOW**](https://github.com/SwansSorrow)⠀ ⠀[**ᰔ.𝙉𝙖𝙞𝙖**](https://github.com/AngelicDeceit)⠀ ⠀[**ᰔ.𝙄𝙢𝙤𝙧**](https://github.com/ChimoryX)⠀ ⠀[**ᰔ.𝙍𝙖𝙞𝙣𝙮**](https://github.com/rainyourday)⠀ ⠀[**ᰔ.𝙈𝙚𝙞**](https://github.com/Eun0i4Xd)
+  [**ᰔ.𝙍𝙖𝙮**](https://github.com/SwansSorrow)⠀ ⠀[**ᰔ.𝙉𝙖𝙞𝙖**](https://github.com/AngelicDeceit)⠀ ⠀[**ᰔ.𝙄𝙢𝙤𝙧**](https://github.com/ChimoryX)⠀ ⠀[**ᰔ.𝙍𝙖𝙞𝙣𝙮**](https://github.com/rainyourday)⠀ ⠀[**ᰔ.𝙈𝙚𝙞**](https://github.com/Eun0i4Xd)
   
 
 <p align="center">
