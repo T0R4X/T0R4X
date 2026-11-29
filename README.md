@@ -242,7 +242,7 @@
 <p align="center">
   <a
   
-  [**ᰔ𝙍𝙖𝙮**](https://github.com/SwansSorrow)⠀ ⠀[**ᰔ𝙉𝙖𝙞𝙖**](https://github.com/AngelicDeceit)⠀ ⠀[**ᰔ𝙄𝙢𝙤𝙧**](https://github.com/ChimoryX)⠀ ⠀[**ᰔ𝙍𝙖𝙞𝙣𝙮**](https://github.com/rainyourday)⠀ ⠀[**ᰔ𝙈𝙚𝙞**](https://github.com/Eun0i4Xd)
+  [**ᰔ.𝙍𝙖𝙮 <- my very cool boy twin go fllw him NOW**](https://github.com/SwansSorrow)⠀ ⠀[**ᰔ.𝙉𝙖𝙞𝙖**](https://github.com/AngelicDeceit)⠀ ⠀[**ᰔ.𝙄𝙢𝙤𝙧**](https://github.com/ChimoryX)⠀ ⠀[**ᰔ.𝙍𝙖𝙞𝙣𝙮**](https://github.com/rainyourday)⠀ ⠀[**ᰔ.𝙈𝙚𝙞**](https://github.com/Eun0i4Xd)
   
 
 <p align="center">
