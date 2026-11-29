@@ -147,7 +147,7 @@
 
   - *I block & hide freely, don't harass me for this .*
 
-  - **I unfriend people if they are weird or ootfs are problematic**
+  - ***I can block / unfriend if you are weird or ootfs are problematic***
 
 <p align="center">
   <a
