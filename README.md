@@ -6,7 +6,7 @@
 <p align="center">
   <a
     
-  [@ˢʰⁱᵖ-ᵗᵒʷⁿ (ᴴᵉᵃᵛʸᵐᵉᵈⁱᶜ)](https://github.com/ship-town) . [@ᶜᵒˢᵖˡᵃʸᵗᵒʷⁿ (ᴹᵉᵈⁱᶜ)](https://github.com/cosplaytown) . [@ᴾᵒⁿʸᵗᵒʷⁿˢ-ʳᵉʷᵃʳᵈˢ (ᴹᵉᵈⁱᶜ)](https://github.com/Ponytowns-rewards) . [@ᶠᴼᴸᴷᵀᴼᵂᴺ (ᴹᵉᵈⁱᶜ)](https://github.com/FOLKTOWN) . [@ᵖᵒⁿʸᵗᵒʷⁿᶜᵒˢᵖˡᵃʸᵉʳˢ (ᴹᵉᵈⁱᶜ)](https://github.com/ponytowncosplayers) . [@ᵖᵒⁿʸᵃᶜʰⁱᵉᵛᵉᵐᵉⁿᵗˢ (ᵀʳᵘᵐᵃⁿ)](https://github.com/ponychievements) . [@ᵖᵗ-ʰᵃˡˡ-ᵒᶠ-ᵐᵉᵈⁱᵃ (ᴴᵉˡˡ & ʸᵒᵘ)](https://github.com/pt-hall-of-media) . [@ᵗⁱᵗˡᵉʰᵒᵃʳᵈ (ᴹᵉᵈⁱᶜ)](https://github.com/titlehoard) . [@ᵐᵘˢⁱᶜ-ᵗᵒʷⁿ (ᴰʳᶠᵉᵉˡᴳᵒᵒᵈ)](https://github.com/music-town) . [@ᵏᵃᵒᵗᵒʷⁿ (ᴹᵉᵈⁱᶜ)](https://github.com/kaotown) . [@ᵖᵗ-ˢʰⁱᵖ-ⁿᵒᵐⁱⁿᵃᵗⁱᵒⁿˢ (ᴹᵉᵈⁱᶜ & ᴴᵉᵃᵛʸᵐᵉᵈⁱᶜ)](https://github.com/pt-ship-nominations) . [@ᵈᵃᵍᵍᵉʳˢᵗʳᵘᶜᵏᵐᵃᵍᵉ (ᴹᵉᵈⁱᶜ)](https://github.com/daggerstruckmage) . [@ᵖⁱᵈᵈˡᵉˢʲᵉᵗ (ᴹᵉᵈⁱᶜ)](https://github.com/piddlesjet) . [@ᵀᴴᴱ-ᵀᴱᴹᴾᴵˢᵀ (ᴹᵉᵈⁱᶜ)](https://github.com/THE-TEMPIST) . [@ᴷⁿᵒˣ-ᴱᵛᵉⁿᵗ (ᴹᵉᵈⁱᶜ)](https://github.com/Knox-Event) . [@ᵖᵗ-ᵉᵛᵉʳʸᵖᵒⁿʸ (ᵐᵉᵈⁱᶜ)](https://github.com/pt-everypony) [@ᵐᵃʳᵛᵉˡᵒᵘˢ-ᵖᵗ (ᴹᵉᵈⁱᶜ)](https://github.com/marvelous-pt) . [@ᵖᵗ-ʰᵃˡˡ-ᵒᶠ-ᶠᵃⁿˢ (ᴹᵉᵈⁱᶜ)](https://github.com/pt-hall-of-fans) . [@ʲᵘᵐⁱⁿᵒᵗᵒʷⁿ (ᴹᵉᵈⁱᶜ)](https://github.com/juminotown) . [@ᴮᵘⁿⁿʸ-ᵗᵒʷⁿ (ᴹᵉᵈⁱᶜ)](https://github.com/Bunny-town) []() []() []()
+  [@ˢʰⁱᵖ-ᵗᵒʷⁿ (ᴴᵉᵃᵛʸᵐᵉᵈⁱᶜ)](https://github.com/ship-town) . [@ᶜᵒˢᵖˡᵃʸᵗᵒʷⁿ (ᴹᵉᵈⁱᶜ)](https://github.com/cosplaytown) . [@ᴾᵒⁿʸᵗᵒʷⁿˢ-ʳᵉʷᵃʳᵈˢ (ᴹᵉᵈⁱᶜ)](https://github.com/Ponytowns-rewards) . [@ᶠᴼᴸᴷᵀᴼᵂᴺ (ᴹᵉᵈⁱᶜ)](https://github.com/FOLKTOWN) . [@ᵖᵒⁿʸᵗᵒʷⁿᶜᵒˢᵖˡᵃʸᵉʳˢ (ᴹᵉᵈⁱᶜ)](https://github.com/ponytowncosplayers) . [@ᵖᵒⁿʸᵃᶜʰⁱᵉᵛᵉᵐᵉⁿᵗˢ (ᵀʳᵘᵐᵃⁿ)](https://github.com/ponychievements) . [@ᵖᵗ-ʰᵃˡˡ-ᵒᶠ-ᵐᵉᵈⁱᵃ (ᴴᵉˡˡ & ʸᵒᵘ)](https://github.com/pt-hall-of-media) . [@ᵗⁱᵗˡᵉʰᵒᵃʳᵈ (ᴹᵉᵈⁱᶜ)](https://github.com/titlehoard) . [@ᵐᵘˢⁱᶜ-ᵗᵒʷⁿ (ᴰʳᶠᵉᵉˡᴳᵒᵒᵈ)](https://github.com/music-town) . [@ᵏᵃᵒᵗᵒʷⁿ (ᴹᵉᵈⁱᶜ)](https://github.com/kaotown) . [@ᵖᵗ-ˢʰⁱᵖ-ⁿᵒᵐⁱⁿᵃᵗⁱᵒⁿˢ (ᴹᵉᵈⁱᶜ & ᴴᵉᵃᵛʸᵐᵉᵈⁱᶜ)](https://github.com/pt-ship-nominations) . [@ᵈᵃᵍᵍᵉʳˢᵗʳᵘᶜᵏᵐᵃᵍᵉ (ᴹᵉᵈⁱᶜ)](https://github.com/daggerstruckmage) . [@ᵖⁱᵈᵈˡᵉˢʲᵉᵗ (ᴹᵉᵈⁱᶜ)](https://github.com/piddlesjet) . [@ᵀᴴᴱ-ᵀᴱᴹᴾᴵˢᵀ (ᴹᵉᵈⁱᶜ)](https://github.com/THE-TEMPIST) . [@ᴷⁿᵒˣ-ᴱᵛᵉⁿᵗ (ᴹᵉᵈⁱᶜ)](https://github.com/Knox-Event) . [@ᵖᵗ-ᵉᵛᵉʳʸᵖᵒⁿʸ (ᵐᵉᵈⁱᶜ)](https://github.com/pt-everypony) [@ᵐᵃʳᵛᵉˡᵒᵘˢ-ᵖᵗ (ᴹᵉᵈⁱᶜ)](https://github.com/marvelous-pt) . [@ᵖᵗ-ʰᵃˡˡ-ᵒᶠ-ᶠᵃⁿˢ (ᴹᵉᵈⁱᶜ)](https://github.com/pt-hall-of-fans) . [@ʲᵘᵐⁱⁿᵒᵗᵒʷⁿ (ᴹᵉᵈⁱᶜ)](https://github.com/juminotown) . [@ᴮᵘⁿⁿʸ-ᵗᵒʷⁿ (ᴹᵉᵈⁱᶜ)](https://github.com/Bunny-town) []() []() []() []() 
 
 
 
@@ -15,7 +15,7 @@
 <p align="center">
   <a
   
-  [𖹭 @ᴄᴏᴜᴘʟᴇ-ᴛᴏᴡɴ 𖹭](https://github.com/couple-town) . [𖹭 @ᴘᴛ-ꜰʀɪᴇɴᴅꜱʜɪᴘꜱ 𖹭](https://github.com/pt-friendships) . [𖹭 @ᴀᴘᴘʀᴇᴄɪᴀᴛɪᴏɴ-ᴘᴛ 𖹭](https://github.com/appreciation-pt)
+  [𖹭 @ᴄᴏᴜᴘʟᴇ-ᴛᴏᴡɴ 𖹭](https://github.com/couple-town) . [𖹭 @ᴘᴛ-ꜰʀɪᴇɴᴅꜱʜɪᴘꜱ 𖹭](https://github.com/pt-friendships) . [𖹭 @ᴀᴘᴘʀᴇᴄɪᴀᴛɪᴏɴ-ᴘᴛ 𖹭](https://github.com/appreciation-pt) . [𖹭 @ᴘᴛ-ᴏꜰ-ᴄʜʀɪꜱᴛᴍᴀꜱ 𖹭 ᴺᵃᵘᵍʰᵗʸ ˡⁱˢᵗ ᵂᴬᴬᴬᴬ](https://github.com/PT-OF-CHRISTMAS))
 
 
 <p align="center">
